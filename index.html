@@ -499,7 +499,7 @@ em.ac{font-family:'Averia Serif Libre',Georgia,serif;font-style:italic;font-weig
 .v-join::before{content:"";position:absolute;width:820px;height:820px;right:-240px;top:-420px;border-radius:50%;border:1px solid rgba(255,255,255,.07);box-shadow:0 0 0 80px rgba(255,255,255,.02),0 0 0 160px rgba(255,255,255,.015)}
 .v-join-in{max-width:1152px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:32px 72px;align-items:end}
 .v-join .v-sub{margin:18px 0 0;max-width:480px}
-@media (max-width:860px){.v-join{padding:88px 24px}.v-join-in{grid-template-columns:1fr}}
+@media (max-width:860px){.v-join{padding:80px 24px 88px}.v-join-in{grid-template-columns:minmax(0,1fr);gap:28px}.v-join::before{display:none}}@media (max-width:480px){.jn-row button{padding:12px 14px!important}}
 .v-join>*{position:relative}
 .v-join .v-eyebrow{color:rgba(255,255,255,.75)}
 .v-join h2{margin:0;font-weight:600;font-size:clamp(38px,5vw,64px);line-height:1;letter-spacing:-.045em}.v-join h2 .tone{color:#8E9196}
@@ -513,7 +513,7 @@ em.ac{font-family:'Averia Serif Libre',Georgia,serif;font-style:italic;font-weig
 /* footer */
 .v-foot{background:#fff;border-top:1px solid var(--line)}
 .v-foot-in{max-width:1200px;margin:0 auto;padding:28px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;font-size:14px;color:var(--ink3)}
-.v-foot a{color:var(--ink);text-decoration:none;font-weight:500}
+.v-foot a{color:var(--ink);text-decoration:none;font-weight:500}@media (max-width:600px){.v-foot-in{flex-direction:column;align-items:flex-start;gap:10px;padding:28px 24px 36px}}
 
 /* modal + demo accents to match */
 .jm h3{font-family:'Manrope',sans-serif;font-weight:600;letter-spacing:-.03em}
@@ -1044,7 +1044,7 @@ renderSteps(); refreshHome(); jump(0);
 <section id="join" class="v-join"><div class="v-join-in">
 <div><p class="v-eyebrow">Founding members</p>
 <h2>Join the waitlist.</h2>
-<p class="v-sub">Founding members lock in their rate. We'll reach out personally as we open spots in your area.</p></div>
+<p class="v-sub">Founding members lock in their rate for 12 months. We'll reach out personally as we open spots in your area.</p></div>
 <form class="sk-form jn-form" name="waitlist" method="POST">
 <input type="hidden" name="form-name" value="waitlist"><input type="hidden" name="source" class="src-in">
 <div class="jn-row"><input type="email" name="email" required placeholder="Your email" aria-label="Your email"><button class="sk-btn" type="submit">Join the waitlist</button></div>
