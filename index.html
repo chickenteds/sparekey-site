@@ -19,9 +19,19 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sparekeyhome.com/og-image.jpg">
-<meta name="theme-color" content="#B8432F">
 
-<link rel="preload" href="font-hanken-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="font-hanken-700.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400;font-display:swap;src:url('font-hanken-400.woff2') format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url('font-hanken-500.woff2') format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url('font-hanken-600.woff2') format('woff2')}@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url('font-hanken-700.woff2') format('woff2')}body{font-family:'Hanken Grotesk',system-ui,sans-serif}</style>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="font-manrope-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font-inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Manrope';font-weight:500;font-display:swap;src:url('font-manrope-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-weight:600;font-display:swap;src:url('font-manrope-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-weight:700;font-display:swap;src:url('font-manrope-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url('font-inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url('font-inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url('font-inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Averia Serif Libre';font-style:italic;font-weight:400;font-display:swap;src:url('font-averia-serif-libre-latin-400-italic.woff2') format('woff2')}
+</style>
 <style>
 body{margin:0;background:#FFFFFF;-webkit-font-smoothing:antialiased}
 a{color:#1A1A1A}
@@ -72,9 +82,9 @@ input::placeholder{color:#8A8A8A}
 .wk-item::before{content:"";position:absolute;left:-36px;top:5px;width:12px;height:12px;border-radius:50%;background:#FAF8F6;border:2px solid #D6D0C9;box-sizing:border-box;transition:border-color .3s,background .3s}
 .wk-item.on::before{border-color:#B8432F;background:#B8432F}
 .wk-when{font-size:13.5px;color:#8A8A8A;font-variant-numeric:tabular-nums}.wk-when b{color:#1A1A1A;font-weight:600;margin-right:6px}
-.wk-what{font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:19px;margin:2px 0 14px;color:#1A1A1A}
+.wk-what{font-family:'Manrope',sans-serif;font-weight:700;font-size:19px;margin:2px 0 14px;color:#1A1A1A}
 .wk-thread{display:flex;flex-direction:column;gap:8px;max-width:420px;min-height:44px;position:relative}
-.bub{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Hanken Grotesk',sans-serif;align-self:flex-start;background:#E9E9EB;color:#111;border-radius:20px;padding:10px 14px;font-size:15.5px;line-height:1.42;max-width:100%}
+.bub{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Manrope',sans-serif;align-self:flex-start;background:#E9E9EB;color:#111;border-radius:20px;padding:10px 14px;font-size:15.5px;line-height:1.42;max-width:100%}
 .bub.me{align-self:flex-end;background:#0A84FF;color:#fff}
 .bub-ph{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:10px -6px -4px;border-radius:12px;overflow:hidden}
 .bub-ph.one{grid-template-columns:1fr}
@@ -121,7 +131,7 @@ input::placeholder{color:#8A8A8A}
 .ow-grid{margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
 .ow-off{margin-top:72px}
 .ow-img{aspect-ratio:4/3;border-radius:6px;background-size:cover;background-position:center;margin-bottom:22px}
-.ow-item h3{margin:0 0 8px;font-family:'Hanken Grotesk',sans-serif;font-size:22px;font-weight:700;letter-spacing:-.3px}
+.ow-item h3{margin:0 0 8px;font-family:'Manrope',sans-serif;font-size:22px;font-weight:700;letter-spacing:-.3px}
 .ow-item p{margin:0;font-size:16.5px;line-height:1.65;color:#4A4A4A;max-width:480px}
 @media (max-width:860px){
 .wk-in{grid-template-columns:1fr;gap:44px;padding:72px 20px}
@@ -171,26 +181,6 @@ input::placeholder{color:#8A8A8A}
 }
 </style>
 <style>.hero-area{display:flex;width:fit-content;max-width:100%;box-sizing:border-box;align-self:flex-start;align-items:center;gap:7px;margin:4px 0 0;padding:7px 13px 7px 11px;border-radius:999px;background:#F6F1EC;font-size:14px;font-weight:500;line-height:1.3;color:#4A4A4A}@media (max-width:420px){.hero-area{font-size:13px;padding:6px 11px 6px 9px;gap:6px}}.pb-list{list-style:none;padding:0;margin:18px auto;max-width:520px;text-align:left;display:grid;gap:12px}.pb-list li{position:relative;padding-left:28px;font-size:16px;line-height:1.5;color:#4A4A4A}.pb-list li::before{content:'';position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:#B8432F url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}.pb-list b{color:#1A1A1A}.pb-small{font-size:14px!important;color:#6B6B6B!important}.pb-strip{padding:28px 0 32px;border-top:1px solid #EFECE8;border-bottom:1px solid #EFECE8;background:#FBF8F5;overflow:hidden}.pb-strip-h{margin:0 auto 14px;max-width:1160px;padding:0 24px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8A8178}.pb-mask{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}.pb-track{display:flex;width:max-content}.pb-row{display:flex;gap:10px;margin:0;padding:0 10px 0 0;list-style:none;animation:pbscroll 48s linear infinite}.pb-row li{white-space:nowrap;padding:9px 16px;border-radius:999px;background:#fff;border:1px solid #EAE4DD;font-size:15px;font-weight:500;color:#3A3A3A}.pb-row li::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#B8432F;margin-right:9px;vertical-align:2px}.pb-strip:hover .pb-row{animation-play-state:paused}@keyframes pbscroll{from{transform:translateX(0)}to{transform:translateX(-100%)}}@media (prefers-reduced-motion:reduce){.pb-row{animation:none}.pb-mask{-webkit-mask-image:none;mask-image:none}.pb-track{flex-wrap:wrap;width:auto;padding:0 24px}.pb-row[aria-hidden]{display:none}.pb-row{flex-wrap:wrap}}@media (max-width:640px){.pb-row{animation-duration:36s}.pb-row li{font-size:14px;padding:8px 14px}}.pl-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:600px;margin:22px auto 6px;text-align:left}.pl-card{border:1px solid #EAE4DD;border-radius:14px;padding:18px 18px 16px;background:#fff}.pricebox .pl-card p{margin:0;max-width:none}.pricebox .pl-name{font-size:14px;font-weight:600;color:#B8432F;letter-spacing:.02em}.pricebox .pl-price{font-size:34px;font-weight:700;letter-spacing:-1px;color:#1A1A1A;line-height:1.15;margin-top:4px}.pricebox .pl-price span{font-size:15px;font-weight:500;color:#6B6B6B;letter-spacing:0;margin-left:2px}.pricebox .pl-for{font-size:14px;font-weight:600;color:#1A1A1A;margin-top:8px;line-height:1.4}.pricebox .pl-what{font-size:14px;color:#5C5C5C;margin-top:6px;line-height:1.5}@media (max-width:560px){.pl-cards{grid-template-columns:1fr}}</style>
-</head>
-<body>
-
-<div style="font-family: 'Hanken Grotesk', system-ui, sans-serif; color: #1A1A1A; background: #FFFFFF; min-height: 100vh">
-
-<header style="position: sticky; top: 0; z-index: 10; border-bottom: 1px solid #EFECE8; background: #FFFFFF">
-<div style="max-width: 1160px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #B8432F">
-<svg width="30" height="30" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><g transform="rotate(-45 24 24)"><path fill-rule="evenodd" d="M12 14a10 10 0 1 1 0 20a10 10 0 1 1 0-20zM12 20a4 4 0 1 0 0 8a4 4 0 1 0 0-8z"></path><rect x="21" y="21" width="25" height="6"></rect><rect x="37" y="27" width="4" height="6"></rect><rect x="42.5" y="27" width="3.5" height="4"></rect></g></svg>
-<span style="font-family: 'Hanken Grotesk', sans-serif; font-weight: 700; font-size: 23px; letter-spacing: -0.5px">sparekey</span>
-</a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
-<a class="sk-link sk-hide-sm" href="#week">How it works</a>
-<a class="sk-link sk-hide-sm" href="#included">Who it's for</a>
-<a class="sk-link sk-hide-sm" href="#pricing">Pricing</a>
-<a class="sk-btn" href="#join" style="text-decoration: none; background: #B8432F; color: #FFFFFF; padding: 11px 18px; border-radius: 10px; font-weight: 600">Join the waitlist</a>
-</nav>
-</div>
-</header>
-
 <style>
 .sk-hero{max-width:1160px;margin:0 auto;padding:32px 24px 72px;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"text phone" "guide phone";column-gap:72px;row-gap:28px;align-items:start}
 .hero-text{grid-area:text;display:flex;flex-direction:column;gap:24px;align-self:end}
@@ -212,8 +202,8 @@ input::placeholder{color:#8A8A8A}
 .hiw-head p{margin:0;max-width:400px;font-size:17px;line-height:1.6;color:#5C5C5C}
 .hiw-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .hiw-card{background:#fff;border:1px solid #ECE8E3;border-radius:18px;padding:28px 26px 22px;display:flex;flex-direction:column}
-.hiw-num{font-family:'Hanken Grotesk',sans-serif;font-size:14px;font-weight:700;color:#B8432F;letter-spacing:.04em;margin-bottom:28px}
-.hiw-card h3{margin:0 0 8px;font-family:'Hanken Grotesk',sans-serif;font-size:20px;font-weight:700;letter-spacing:-.4px}
+.hiw-num{font-family:'Manrope',sans-serif;font-size:14px;font-weight:700;color:#B8432F;letter-spacing:.04em;margin-bottom:28px}
+.hiw-card h3{margin:0 0 8px;font-family:'Manrope',sans-serif;font-size:20px;font-weight:700;letter-spacing:-.4px}
 .hiw-card p{margin:0 0 24px;font-size:15px;line-height:1.6;color:#5C5C5C}
 .hiw-meta{margin-top:auto;padding-top:16px;border-top:1px solid #F1EEEA;font-size:13px;font-weight:600;color:#1A1A1A}
 @media (max-width:820px){.hiw-grid{grid-template-columns:1fr}.hiw-num{margin-bottom:14px}}
@@ -249,13 +239,13 @@ input::placeholder{color:#8A8A8A}
  display:flex;flex-direction:column;justify-content:space-between;transform:rotateY(-14deg) rotateX(8deg) rotate(-3deg);animation:mfloat 7s ease-in-out infinite}
 .mcard::before{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:28px solid rgba(255,255,255,.07)}
 .mc-top{display:flex;justify-content:space-between;align-items:center;position:relative}
-.mc-logo{display:flex;align-items:center;gap:8px;font-family:'Hanken Grotesk',sans-serif;font-size:20px;letter-spacing:-.4px}
+.mc-logo{display:flex;align-items:center;gap:8px;font-family:'Manrope',sans-serif;font-size:20px;letter-spacing:-.4px}
 .mc-tag{white-space:nowrap;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.16);padding:6px 10px;border-radius:999px}
 .mc-mid{position:relative;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
 .mc-chip{flex:none;width:40px;height:30px;border-radius:7px;background:linear-gradient(135deg,#F3DDA6,#C9A55A);position:relative;opacity:.95}
 .mc-bottom{display:flex;gap:32px;position:relative}
 .mc-bottom small{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-bottom:3px}
-.mc-bottom span{font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:16px}
+.mc-bottom span{font-family:'Manrope',sans-serif;font-weight:700;font-size:16px}
 .mc-shine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 45%,transparent 60%);transform:translateX(-120%);animation:mshine 6s ease-in-out infinite 1.5s}
 @keyframes mfloat{0%,100%{transform:rotateY(-14deg) rotateX(8deg) rotate(-3deg) translateY(0)}50%{transform:rotateY(-8deg) rotateX(4deg) rotate(-2deg) translateY(-10px)}}
 @keyframes mshine{0%,60%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
@@ -274,16 +264,16 @@ input::placeholder{color:#8A8A8A}
 @media (prefers-reduced-motion:reduce){.mcard,.mc-shine{animation:none}.js-anim .rv{opacity:1;transform:none;transition:none}}
 
 .hiw{max-width:1080px;margin:0 auto;padding:64px 0 8px}
-.hw-h{margin:0;font-family:'Hanken Grotesk',sans-serif;font-size:clamp(28px,3vw,38px);font-weight:700;letter-spacing:-1px;line-height:1.12;color:#1A1A1A}
+.hw-h{margin:0;font-family:'Manrope',sans-serif;font-size:clamp(28px,3vw,38px);font-weight:700;letter-spacing:-1px;line-height:1.12;color:#1A1A1A}
 .hw-sub{margin:12px 0 0;font-size:17px;line-height:1.6;color:#5C5C5C;max-width:560px}
 .hw-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}
 .hw-col{border-top:2px solid #1A1A1A;padding-top:18px}
-.hw-col h3{margin:0 0 8px;font-family:'Hanken Grotesk',sans-serif;font-size:19px;font-weight:700}
+.hw-col h3{margin:0 0 8px;font-family:'Manrope',sans-serif;font-size:19px;font-weight:700}
 .hw-col p{margin:0;font-size:15.5px;line-height:1.6;color:#5C5C5C}
 .who-sec{max-width:1160px;margin:0 auto;padding:96px 24px}
 .who-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:36px}
 .who-img{aspect-ratio:3/2;border-radius:6px;background-size:cover;background-position:center;margin-bottom:20px}
-.owner h3{margin:0 0 6px;font-family:'Hanken Grotesk',sans-serif;font-size:22px;font-weight:700}
+.owner h3{margin:0 0 6px;font-family:'Manrope',sans-serif;font-size:22px;font-weight:700}
 .owner p{margin:0 0 14px;color:#5C5C5C;font-size:16px;line-height:1.55}
 .owner ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:15.5px}
 .owner li{display:flex;gap:10px;align-items:center}
@@ -293,7 +283,7 @@ input::placeholder{color:#8A8A8A}
 .pricebox .sk-btn{display:inline-block;text-decoration:none;background:#B8432F;color:#fff;padding:15px 30px;border-radius:10px;font-weight:600;font-size:16px}
 .founder{max-width:860px;margin:0 auto;padding:104px 24px;display:block}
 .f-photo{aspect-ratio:4/5;border-radius:6px;background-size:cover;background-position:62% center}
-.f-quote{margin:0 0 24px;font-family:'Hanken Grotesk',sans-serif;font-size:clamp(24px,2.5vw,32px);line-height:1.4;font-weight:600;letter-spacing:-.5px}
+.f-quote{margin:0 0 24px;font-family:'Manrope',sans-serif;font-size:clamp(24px,2.5vw,32px);line-height:1.4;font-weight:600;letter-spacing:-.5px}
 .f-name{margin:0;display:flex;flex-direction:column;gap:2px}.f-name span{font-size:14px;color:#6B6B6B}
 @media (max-width:820px){.hw-cols,.who-grid{grid-template-columns:1fr;gap:28px}.founder{grid-template-columns:1fr;gap:32px;padding:72px 24px}.f-photo{aspect-ratio:4/3}}
 
@@ -324,19 +314,249 @@ input::placeholder{color:#8A8A8A}
 .sk-hero #reset{display:none!important}.sk-hero #next{background:none!important;color:#B8432F!important;padding:6px 14px!important;font-weight:600;font-size:15px;box-shadow:none!important;border:0!important}.sk-hero #next:hover{text-decoration:underline}.sk-hero .hero-guide{grid-area:guide;width:auto;max-width:520px;gap:14px}.sk-hero .hero-guide .steps{gap:2px}.sk-hero .hero-guide .steps button{padding:9px 14px}.sk-hero h1{font-size:clamp(42px,4.6vw,58px)!important}
 @media (max-width:960px){.sk-hero{grid-template-columns:1fr;grid-template-areas:"text" "phone" "guide";justify-items:center;padding-top:48px}.hero-text{max-width:620px}.hero-phone{width:100%;display:flex;justify-content:center}.hero-phone .phone{max-width:100%}.sk-hero .hero-guide{width:100%}}
 </style>
-<section id="top" class="sk-hero">
-<div class="hero-text">
-<h1 style="margin: 0; font-family: 'Hanken Grotesk', sans-serif; font-weight: 700; font-size: clamp(44px, 5.2vw, 64px); line-height: 1.04; letter-spacing: -2px; text-wrap: balance; max-width: 560px">Care when you're not there</h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #5C5C5C; max-width: 480px">Local caretakers check on your home, catch problems early, and send trusted pros. All by text.</p>
+<style>
+/* ===== v2: clean, airy, centered (Manrope + Inter + serif italic accents) ===== */
+:root{--ink:#1B1C1D;--ink2:#5F6368;--ink3:#8E9196;--line:#ECEDEF;--soft:#F6F7F8;--brand:#B8432F;--brand-d:#8F2F20}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
+.v-page{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.v-h2,.hw-h,.wk-what,.ow-item h3,.f-quote,.ldg-n{font-family:'Manrope',system-ui,sans-serif!important}
+em.ac{font-family:'Averia Serif Libre',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.02em}
+.v-wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.v-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px 72px;align-items:end;max-width:1152px;margin:0 auto;text-align:left}.v-head .v-sub{margin:0 0 6px;max-width:460px}@media (max-width:820px){.v-head{grid-template-columns:1fr;gap:14px}}
+.v-eyebrow{margin:0 0 12px;font-size:15px;font-weight:500;color:var(--ink3)}
+.v-h2,.hw-h{margin:0;font-weight:600!important;font-size:clamp(32px,4vw,48px)!important;line-height:1.08!important;letter-spacing:-.035em!important;color:var(--ink)!important;text-wrap:balance}
+.v-sub{margin:16px auto 0;max-width:560px;font-size:18px;line-height:1.5;font-weight:500;color:var(--ink2);letter-spacing:-.01em}
+.v-pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;background:var(--ink);color:#fff!important;text-decoration:none;font:600 15px/1 'Manrope',sans-serif;padding:14px 22px;cursor:pointer;white-space:nowrap;transition:transform .2s,background .2s}
+.v-pill:hover{background:#000;transform:translateY(-1px)}
+.v-pill.light{background:#fff;color:var(--ink)!important}
+.v-pill.light:hover{background:#F1F2F3}
+.v-pill.soft{background:#EEEFF1;color:var(--ink)!important}
+
+/* nav: floating pill that becomes a bar */
+.v-nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;justify-content:center;padding:20px 16px 0;pointer-events:none;transition:padding .35s ease}
+.v-nav-in{pointer-events:auto;width:100%;max-width:820px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:999px;padding:8px 8px 8px 22px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 30px rgba(0,0,0,.06);transition:max-width .45s cubic-bezier(.2,.7,.2,1),border-radius .45s,box-shadow .35s,padding .35s}
+.v-nav.bar{padding:0}
+.v-nav.bar .v-nav-in{max-width:100%;border-radius:0;padding:12px max(24px,calc((100% - 1200px)/2 + 24px));box-shadow:0 1px 0 var(--line)}
+.v-logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.v-logo svg{color:var(--brand)}
+.v-logo span{font:700 21px/1 'Manrope',sans-serif;letter-spacing:-.03em}
+.v-links{display:flex;gap:26px}
+.v-links a{font:600 15px/1 'Manrope',sans-serif;color:var(--ink);text-decoration:none;opacity:.85}
+.v-links a:hover{opacity:1}
+@media (max-width:720px){.v-links{display:none}.v-nav{padding:12px 12px 0}.v-nav-in{padding:6px 6px 6px 16px}.v-nav .v-pill{padding:12px 16px;font-size:14px}}
+
+/* hero */
+.v-hero{position:relative;padding:150px 0 0;text-align:center;overflow:hidden}
+.v-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--soft);font:500 14px/1.2 'Inter',sans-serif;color:var(--ink2)}
+.v-badge svg{flex:none}
+.v-hero h1{margin:22px auto 0;max-width:900px;font-weight:600;font-size:clamp(46px,7.4vw,92px);line-height:.98;letter-spacing:-.045em;text-wrap:balance}
+.v-hero h1 .tone{color:var(--brand);white-space:nowrap}.v-hero h1 .tone svg{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.26em;overflow:visible;pointer-events:none}.v-hero h1 .tone path{stroke:var(--brand);stroke-width:5.5;fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:uline 1s .5s cubic-bezier(.6,0,.2,1) forwards}@keyframes uline{to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.v-hero h1 .tone path{animation:none;stroke-dashoffset:0}}@media (max-width:520px){.v-hero h1 .tone path{stroke-width:4.5}}
+.v-hero .v-sub{font-size:clamp(17px,1.6vw,20px);max-width:560px;margin-top:22px}
+.v-hero .hero-join{max-width:460px;margin:30px auto 0;align-items:center}
+.hj-row{background:#fff!important;border:1px solid #E3E4E6!important;border-radius:999px!important;padding:6px!important;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.hj-row input{padding:10px 16px!important;font-family:'Inter',sans-serif!important}
+.hj-row button{background:var(--ink)!important;border-radius:999px!important;padding:13px 20px!important;font:600 15px/1 'Manrope',sans-serif!important}
+.hj-row button:hover{background:#000!important;box-shadow:none!important}
+.hj-note{font-size:14px;color:var(--ink3);text-align:center}
+.v-hero .hero-join,.v-join .jn-form{width:100%;box-sizing:border-box}.hj-row,.jn-row{width:100%;box-sizing:border-box}
+.hj-ok{text-align:center}
+.v-hero-img{position:relative;max-width:1200px;margin:56px auto 0;padding:0 24px}.v-hero-img div{height:clamp(320px,46vw,620px);border-radius:32px;background:url('img-hero-living.jpg') center 62%/cover no-repeat}
+@media (max-width:720px){.v-hero{padding-top:112px}.v-hero-img{margin-top:36px;padding:0 12px}.v-hero-img div{height:360px;border-radius:24px;background-position:60% 60%}.v-hero .hero-join{padding:0 4px}.hj-row button{padding:12px 14px!important}}
+
+/* problem strip */
+.pb-strip{background:#fff!important;border:0!important;padding:56px 0 8px!important}
+.pb-strip-h{text-align:center;text-transform:none!important;letter-spacing:0!important;font:500 15px/1 'Inter',sans-serif!important;color:var(--ink3)!important;margin-bottom:18px!important}
+.pb-row li{background:var(--soft)!important;border:0!important;font:600 15px/1.2 'Manrope',sans-serif!important;color:var(--ink)!important;padding:11px 18px!important}.pb-row{gap:10px!important}
+.pb-row li::before{background:var(--brand)!important}
+
+/* how it works: demo stage */
+.v-how{padding:120px 0 40px}
+.v-stage{margin:48px auto 0;max-width:1152px;background:var(--soft);border-radius:36px;padding:12px}
+.v-stage-in{position:relative;border-radius:28px;overflow:hidden;background:url('img-kitchen-wide.jpg') center 45%/cover;padding:56px 24px;display:flex;justify-content:center}
+.v-stage-in::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(0,0,0,.18))}
+.v-stage .hero-phone{position:relative;z-index:1}
+.v-stage .hero-phone .phone{height:680px;box-shadow:0 40px 90px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.2)}
+.v-float{position:absolute;z-index:2;left:32px;bottom:32px;width:300px;padding:18px 20px;border-radius:22px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 10px 30px rgba(0,0,0,.12);text-align:left}
+.v-float b{display:block;font:600 16px/1.3 'Manrope',sans-serif;letter-spacing:-.02em;margin-bottom:10px}
+.v-float ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.v-float li{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:500;color:#2A2B2D}
+.v-float li svg{flex:none;color:var(--ink)}
+.v-float.r{left:auto;right:32px;top:32px;bottom:auto;width:auto}
+.v-float.r .stat{display:flex;align-items:baseline;gap:8px;font:600 15px/1 'Manrope',sans-serif}
+.v-float.r .stat strong{font-size:28px;letter-spacing:-.03em}
+.v-float.r .stat span{color:var(--ink2);font-weight:500}
+.v-stage .hp-cap{justify-content:center;margin-top:4px;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--ink2);font-size:14px}
+.dots button.on,.dots button.done{background:var(--ink)!important}
+@media (max-width:1000px){.v-float{display:none}}
+@media (max-width:560px){.v-how{padding:88px 0 24px}.v-stage{border-radius:28px;padding:8px;margin-top:32px}.v-stage-in{border-radius:22px;padding:24px 10px}.v-stage .hero-phone{width:100%}.v-stage .hero-phone .phone{height:640px;width:100%!important}}
+
+/* week */
+.wk{background:#fff!important;border:0!important}
+.wk-in{padding:96px 24px!important}
+.wk-side>p,.wk-facts dd{color:var(--ink2)!important}
+.wk-facts>div{border-color:var(--line)!important}
+.wk-facts dt{font-family:'Manrope',sans-serif;font-weight:600}
+.wk-list::before{background:var(--line)!important}
+.wk-list::after{background:var(--ink)!important}
+.wk-item::before{background:#fff!important}
+.wk-item.on::before{border-color:var(--ink)!important;background:var(--ink)!important}
+.wk-what{font-weight:600!important;letter-spacing:-.02em;font-size:20px!important}
+.bub{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif!important}
+
+/* checklist band */
+.v-band{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 80% 10%,#C8533D 0%,#B8432F 40%,#9C3524 100%);color:#fff;padding:112px 0 120px;text-align:left}
+.v-band::before,.v-band::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.10);pointer-events:none}
+.v-band::before{width:900px;height:900px;right:-260px;top:-380px;box-shadow:0 0 0 70px rgba(255,255,255,.025),0 0 0 140px rgba(255,255,255,.02)}
+.v-band::after{width:700px;height:700px;left:-300px;bottom:-420px;box-shadow:0 0 0 70px rgba(255,255,255,.025)}
+.v-band .v-eyebrow{color:rgba(255,255,255,.7)}
+.v-band .v-h2{color:#fff!important}
+.v-band .v-sub{color:rgba(255,255,255,.82)}
+.v-chips{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:900px;margin:44px auto 0}
+.v-chip{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:500 15.5px/1 'Inter',sans-serif;color:#fff}
+.v-chip svg{flex:none;opacity:.95}
+.mqs{position:relative;z-index:1;margin-top:48px;display:flex;flex-direction:column;gap:12px}.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}.mq-track{display:flex;width:max-content;animation:mq 46s linear infinite}.mq.rev .mq-track{animation-direction:reverse;animation-duration:52s}.mqs:hover .mq-track{animation-play-state:paused}.mq ul{display:flex;gap:12px;margin:0;padding:0 12px 0 0;list-style:none}.mq li{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;background:#fff;color:var(--ink);border-radius:999px;padding:13px 20px 13px 16px;font:600 16px/1 'Manrope',sans-serif;letter-spacing:-.01em;box-shadow:0 6px 18px rgba(80,20,10,.12)}.mq li svg{color:var(--brand);flex:none}@keyframes mq{to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.mq-track{animation:none}}.v-tiles{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1152px;margin:48px auto 0}
+.v-tile{background:#fff;color:var(--ink);border-radius:22px;padding:22px 22px 24px;display:flex;flex-direction:column;gap:4px;box-shadow:0 8px 24px rgba(80,20,10,.12)}
+.v-tile .ti{width:40px;height:40px;border-radius:12px;background:#F8ECE9;color:var(--brand);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.v-tile b{font:600 17px/1.3 'Manrope',sans-serif;letter-spacing:-.02em}
+.v-tile>span:last-child{font-size:14.5px;line-height:1.5;color:var(--ink2)}
+@media (max-width:900px){.v-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.v-tiles{grid-template-columns:1fr 1fr;gap:10px}.v-tile{padding:16px 16px 18px;border-radius:18px}.v-tile>span:last-child{font-size:13.5px}}
+
+/* ledger */
+.ldg{background:var(--soft)}
+.ldg-in{padding:112px 24px!important}
+
+.ldg-rows{border-top:0!important;background:#fff;border-radius:28px;padding:8px 32px!important;margin-top:44px!important}
+.ldg-rows li{border-color:var(--line)!important}
+.ldg-n{font-weight:600!important;letter-spacing:-.03em!important}
+.ldg-us .ldg-n{color:var(--brand)!important}
+@media (max-width:860px){.ldg-rows{padding:4px 20px!important;border-radius:22px}}
+
+/* catch: rounded gallery */
+.cx{padding:120px 24px 0!important}
+
+.cx-img{border-radius:20px!important}
+.js-cx .cx-img{clip-path:inset(0 0 100% 0 round 20px)!important}
+.js-cx figure.lit .cx-img{clip-path:inset(0 0 0 0 round 20px)!important}
+.cx figcaption{color:var(--ink2)!important}
+
+/* owners */
+.ow{padding:120px 24px!important}
+
+.ow-grid{gap:24px!important}
+.ow-off{margin-top:0!important}
+.ow-item{background:var(--soft);border-radius:28px;padding:12px 12px 28px}
+.ow-img{border-radius:20px!important;margin-bottom:22px!important}
+.ow-item h3,.ow-item p{padding:0 16px}
+.ow-item h3{font-weight:600!important;letter-spacing:-.025em!important;font-size:24px!important}
+.ow-item p{color:var(--ink2)!important;font-size:16px!important}
+
+/* pricing */
+.price-sec{background:var(--soft);border:0!important;padding:112px 0}
+.v-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1040px;margin:48px auto 0;text-align:left}
+.v-plan{background:#fff;border-radius:28px;padding:32px 32px 30px;display:flex;flex-direction:column}
+.v-plan .nm{margin:0;font:500 16px/1.2 'Inter',sans-serif;color:var(--ink)}
+.v-plan .v-price{margin:8px 0 0;font:600 30px/1.1 'Manrope',sans-serif;letter-spacing:-.03em}
+.v-plan .v-price .from{font-size:17px;color:var(--ink2);font-weight:500;margin-right:2px}.v-plan .v-price span{font-size:17px;color:var(--ink2);font-weight:500;letter-spacing:-.01em}
+.v-plan .for{margin:6px 0 0;font-size:15px;color:var(--ink2)}.v-plan .vs{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;margin:14px 0 0;padding:8px 12px;border-radius:10px;background:var(--soft);font-size:13.5px;line-height:1.35;color:var(--ink2)}.v-plan .vs::before{content:'';flex:none;width:6px;height:6px;border-radius:50%;background:#B9BBBF}.v-src{display:block;margin-top:8px;font-size:12.5px;color:#A3A6AB}.v-src a{color:#A3A6AB}
+.v-rows{margin:18px 0 0;border-top:1px solid var(--line)}.v-rows div{display:flex;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}.v-rows span{font-size:15px;color:#3C3E42}.v-rows b{font:600 17px/1 'Manrope',sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.v-rows .us span{font-weight:600;color:var(--ink)}.v-rows .us b{color:var(--brand)}.v-rows .mut span,.v-rows .mut b{color:var(--ink3)}.v-vs{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0 0}.v-vs>div{border-radius:16px;padding:14px 16px;background:var(--soft);display:flex;flex-direction:column;gap:3px}.v-vs span{font-size:13.5px;color:var(--ink2)}.v-vs b{font:600 22px/1.1 'Manrope',sans-serif;letter-spacing:-.025em;color:var(--ink2)}.v-vs small{font-size:12.5px;line-height:1.35;color:var(--ink3)}@media (max-width:420px){.v-vs b{font-size:19px}.v-vs>div{padding:12px 14px}}.v-vs .us{background:#F8ECE9}.v-vs .us span{color:var(--brand-d);font-weight:600}.v-vs .us b{color:var(--brand)}.v-vs i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;font:600 11px/1 'Manrope',sans-serif;font-style:normal;color:var(--ink2)}.v-tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:16px 0 0}.v-tiers div{background:var(--soft);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}.v-tiers.two{grid-template-columns:1fr 1fr}.v-tiers .mut{color:var(--ink2)}.v-tiers .us{background:#F8ECE9}.v-tiers .us span{color:var(--brand-d)}.v-tiers .us b{color:var(--brand)}.v-tnote{margin:10px 0 0;font-size:12.5px;line-height:1.45;color:var(--ink3)}.v-tiers span{font-size:12.5px;color:var(--ink2)}.v-tiers b{font:600 17px/1 'Manrope',sans-serif;letter-spacing:-.02em}.v-plan ul{list-style:none;margin:22px 0 4px;padding:0;display:flex;flex-direction:column;gap:12px}
+.v-plan li{display:flex;align-items:center;gap:12px;font-size:16px;color:#3C3E42}
+.v-plan li svg{flex:none;color:var(--ink2)}
+.v-plan .v-pill{align-self:flex-start;margin-top:auto}
+.v-cta{max-width:1040px;margin:16px auto 0;background:var(--ink);color:#fff;border-radius:22px;padding:14px 14px 14px 26px;display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;font-size:15px;line-height:1.45;color:rgba(255,255,255,.75)}.v-cta b{color:#fff;font-weight:600}.v-cta .v-pill{background:#fff;color:var(--ink)!important;flex:none}.v-cta .v-pill:hover{background:#F1F2F3}@media (max-width:640px){.v-cta{flex-direction:column;align-items:stretch;padding:20px}.v-cta .v-pill{width:100%}}.v-why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;max-width:1040px;margin:48px auto 0;text-align:left}
+.v-why div{padding:0}.v-why svg{display:block;color:var(--brand);margin-bottom:12px}
+.v-why b{display:block;font:600 16px/1.3 'Manrope',sans-serif;letter-spacing:-.015em;margin-bottom:6px}
+.v-why span{font-size:14.5px;line-height:1.5;color:var(--ink2)}
+.v-fine{margin:40px auto 0;max-width:1040px;text-align:left;font-size:13.5px;line-height:1.55;color:var(--ink3)}.v-fine a{color:var(--ink3)}
+@media (max-width:820px){.v-plans,.v-why{grid-template-columns:1fr}.price-sec{padding:88px 0}.v-plan{padding:26px 24px}}
+
+
+.v-cmp{max-width:1040px;margin:16px auto 0;background:#fff;border-radius:28px;padding:24px 28px 18px;display:grid;grid-template-columns:1fr 1fr;gap:8px 48px;text-align:left}
+.v-cmp-k{margin:0 0 10px;font:600 15px/1.3 'Manrope',sans-serif;letter-spacing:-.01em}
+.v-cmp-k span{font:500 14px/1.3 'Inter',sans-serif;color:var(--ink3)}
+.v-cmp-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.v-cmp-row span{font-size:15px;color:var(--ink2)}
+.v-cmp-row b{font:600 20px/1 'Manrope',sans-serif;letter-spacing:-.02em;color:var(--ink2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.v-cmp-row small{font-size:13px;font-weight:500;color:var(--ink3);margin-left:2px}
+.v-cmp-row.us{border-bottom:0}
+.v-cmp-row.us span{color:var(--ink);font-weight:600}
+.v-cmp-row.us b{color:var(--brand);font-size:24px}
+.v-cmp-us{margin:2px 0 0;font-size:14px;line-height:1.5;color:var(--ink3)}
+.v-cmp-note{grid-column:1/-1;margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.5;color:var(--ink3)}
+.v-cmp-note a{color:var(--ink3)}
+@media (max-width:760px){.v-cmp-row span{font-size:14px}.v-cmp-row b{font-size:18px}.v-cmp{grid-template-columns:1fr;gap:28px;padding:20px 20px 16px;border-radius:22px}}
+
+/* founder */
+.founder{max-width:1200px!important;padding:128px 24px!important;text-align:left}.founder .f-quote{max-width:900px}
+.f-quote{font-weight:600!important;font-size:clamp(24px,2.6vw,34px)!important;line-height:1.22!important;letter-spacing:-.03em!important;text-wrap:balance}
+.f-name{align-items:flex-start}
+.f-name b{font-family:'Manrope',sans-serif;font-weight:600}
+.f-name span{color:var(--ink3)!important}
+
+/* join */
+.v-join{position:relative;overflow:hidden;color:#fff;text-align:left;padding:120px 24px;background:#1B1C1D}
+.v-join::before{content:"";position:absolute;width:820px;height:820px;right:-240px;top:-420px;border-radius:50%;border:1px solid rgba(255,255,255,.07);box-shadow:0 0 0 80px rgba(255,255,255,.02),0 0 0 160px rgba(255,255,255,.015)}
+.v-join-in{max-width:1152px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:32px 72px;align-items:end}
+.v-join .v-sub{margin:18px 0 0;max-width:480px}
+@media (max-width:860px){.v-join{padding:88px 24px}.v-join-in{grid-template-columns:1fr}}
+.v-join>*{position:relative}
+.v-join .v-eyebrow{color:rgba(255,255,255,.75)}
+.v-join h2{margin:0;font-weight:600;font-size:clamp(38px,5vw,64px);line-height:1;letter-spacing:-.045em}.v-join h2 .tone{color:#8E9196}
+.v-join .v-sub{color:rgba(255,255,255,.85)}
+.v-join .jn-form{margin:0 0 6px}
+.jn-row{background:rgba(255,255,255,.96)!important;border:0!important;border-radius:999px!important;padding:6px!important}
+.jn-row input{color:var(--ink)!important;font-family:'Inter',sans-serif!important;padding:10px 16px!important}
+.jn-row input::placeholder{color:var(--ink3)!important}
+.jn-row button{background:var(--ink)!important;border-radius:999px!important;font:600 15px/1 'Manrope',sans-serif!important;padding:13px 20px!important}
+
+/* footer */
+.v-foot{background:#fff;border-top:1px solid var(--line)}
+.v-foot-in{max-width:1200px;margin:0 auto;padding:28px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;font-size:14px;color:var(--ink3)}
+.v-foot a{color:var(--ink);text-decoration:none;font-weight:500}
+
+/* modal + demo accents to match */
+.jm h3{font-family:'Manrope',sans-serif;font-weight:600;letter-spacing:-.03em}
+.jm-card{border-radius:28px}
+.jm-primary{background:var(--ink)!important;border-radius:999px!important;font-family:'Manrope',sans-serif!important}
+.jm-ghost{border-radius:999px!important}
+.jm-form input,.jm-form select{border-radius:14px!important;border-color:#E3E4E6!important;font-family:'Inter',sans-serif!important}
+.jm-form input:focus,.jm-form select:focus{border-color:var(--ink)!important;box-shadow:0 0 0 3px rgba(27,28,29,.08)!important}
+.jm-ok input{accent-color:var(--ink)!important}
+@media (max-width:760px){.jm-card{border-radius:24px 24px 0 0}}
+</style>
+</head>
+<body>
+<div class="v-page">
+<header class="v-nav" id="vNav"><div class="v-nav-in">
+<a class="v-logo" href="#top"><svg width="26" height="26" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><g transform="rotate(-45 24 24)"><path fill-rule="evenodd" d="M12 14a10 10 0 1 1 0 20a10 10 0 1 1 0-20zM12 20a4 4 0 1 0 0 8a4 4 0 1 0 0-8z"></path><rect x="21" y="21" width="25" height="6"></rect><rect x="37" y="27" width="4" height="6"></rect><rect x="42.5" y="27" width="3.5" height="4"></rect></g></svg><span>sparekey</span></a>
+<nav class="v-links" aria-label="Main"><a href="#how">How it works</a><a href="#included">Who it's for</a><a href="#pricing">Pricing</a></nav>
+<a class="v-pill" href="#join">Join the waitlist</a>
+</div></header>
+<section id="top" class="v-hero">
+<div class="v-wrap">
+<span class="v-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#B8432F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Starting in Orlando, all of Florida welcome</span>
+<h1>Care when you're <span class="tone">not there.</span></h1>
+<p class="v-sub">Local caretakers check on your home, catch problems early, and send trusted pros. All by text.</p>
 <form id="heroJoin" class="hero-join sk-form" name="waitlist" method="POST">
 <input type="hidden" name="form-name" value="waitlist"><input type="hidden" name="source" class="src-in"><p hidden><label>Leave empty <input name="bot-field"></label></p>
 <div class="hj-row"><input type="email" name="email" required placeholder="Your email" aria-label="Your email"><button class="sk-btn" type="submit">Join the waitlist</button></div>
 <div class="hj-ok">You're on the list. We'll be in touch soon.</div>
-<div class="hj-note">Founding members lock in their rate.</div>
+<div class="hj-note">Founding members lock in their rate for 12 months.</div>
 <div class="hj-err">That didn't go through. Please try again.</div>
 </form>
-<p class="hero-area"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B8432F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Starting in Orlando. All of Florida welcome.</span></p>
 </div>
+<div class="v-hero-img"><div role="img" aria-label="A bright living room with sliding doors that open onto a lake"></div></div>
+</section>
+<section id="how" class="v-how">
+<div class="v-wrap">
+<div class="v-head rv"><div><p class="v-eyebrow">How it works</p><h2 class="v-h2">Your home, checked and reported by text</h2></div><p class="v-sub">Tap a reply in the demo to try it. No app, no logins.</p></div>
+<div class="v-stage rv">
+<div class="v-stage-in">
+<div class="v-float"><b>Everything in one text thread</b><ul>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg>Photo report after every visit</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12l-8.5 8.5a2.1 2.1 0 0 1-3-3L12 9"/><path d="M17.6 15 22 10.6M20 12.6l-6.4-6.4a3 3 0 0 0-4.2 0L8 7.6l1.5 1.5 1.5-1.5 6.5 6.5"/></svg>Repairs approved with one tap</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>Text "we're back" to pause</li></ul></div>
 <div class="hero-phone"><div class="hp-inner">
 <div class="phone" aria-label="Sparekey demo phone">
     <div class="screen">
@@ -409,14 +629,16 @@ input::placeholder{color:#8A8A8A}
 <div class="hp-cap"><div class="dots" id="dots"></div><span id="hpHint">Playing a demo. Tap a reply to take over.</span></div></div>
 </div>
 <div hidden><ol class="steps" id="steps"></ol><button id="next"></button><button id="reset"></button></div>
+</div>
+</div>
+</div>
 </section>
-
 <div id="demo-assets">
 <style>
 :root{--accent:#B8432F;--accent-soft:#F7E9E5;--ink:#1A1A1A;--ink2:#5C5C5C;--ink3:#8A8A8A;--line:#ECE8E3;--bg:#FAF8F6;--green:#1F7A4D;--green-soft:#E6F2EB;--amber:#9A5B00;--amber-soft:#FBF1DF}
 *{box-sizing:border-box}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-.jak{font-family:'Hanken Grotesk',sans-serif}
+.jak{font-family:'Manrope',sans-serif}
 .wrap{display:flex;align-items:center;justify-content:center;gap:56px;padding:40px 24px}
 /* Guide */
 .guide{width:340px;display:flex;flex-direction:column;gap:22px}
@@ -737,12 +959,6 @@ renderSteps(); refreshHome(); jump(0);
 })();
 </script>
 </div>
-
-<section class="pb-strip" aria-label="Problems Sparekey catches">
-<p class="pb-strip-h">What we catch while you're away</p>
-<div class="pb-mask"><div class="pb-track"><ul class="pb-row"><li>The AC stopped overnight</li><li>A slow drip under the sink</li><li>Humidity creeping up</li><li>Palm fronds on the lanai after a storm</li><li>Mail and packages piling up</li><li>A guest locked out at 9 PM</li><li>The cleaner didn't show</li><li>A tripped breaker</li><li>The pool turning green</li><li>A fridge left open</li><li>Shutters to put up before a storm</li><li>Ants in the kitchen</li></ul><ul class="pb-row" aria-hidden="true"><li>The AC stopped overnight</li><li>A slow drip under the sink</li><li>Humidity creeping up</li><li>Palm fronds on the lanai after a storm</li><li>Mail and packages piling up</li><li>A guest locked out at 9 PM</li><li>The cleaner didn't show</li><li>A tripped breaker</li><li>The pool turning green</li><li>A fridge left open</li><li>Shutters to put up before a storm</li><li>Ants in the kitchen</li></ul></div></div>
-</section>
-
 <section id="week" class="wk">
 <div class="wk-in">
 <div class="wk-side">
@@ -750,7 +966,7 @@ renderSteps(); refreshHome(); jump(0);
 <p>Every visit, alert, and repair comes to you in one text thread. No app, no logins.</p>
 <dl class="wk-facts">
 <div><dt>Visits</dt><dd>Weekly or every two weeks</dd></div>
-<div><dt>Plans</dt><dd>From $119 a month. Pause when you're home.</dd></div>
+<div><dt>Plans</dt><dd>From $69 a month. Pause when you're home.</dd></div>
 <div><dt>Repairs</dt><dd>Vetted local pros at member rates</dd></div>
 </dl>
 </div>
@@ -768,7 +984,12 @@ renderSteps(); refreshHome(); jump(0);
 </ol>
 </div>
 </section>
-
+<section class="v-band" aria-label="Problems Sparekey catches">
+<div class="v-wrap">
+<div class="v-head rv"><div><p class="v-eyebrow">Every visit</p><h2 class="v-h2">What we catch while you're away</h2></div><p class="v-sub">The same walkthrough every time, with photos sent to you before we lock up.</p></div>
+</div>
+<div class="mqs"><div class="mq"><div class="mq-track"><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>AC out</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/></svg>Slow leak</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-5"/></svg>High humidity</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 17A4.5 4.5 0 0 0 17 8a6 6 0 0 0-11.5 2A3.5 3.5 0 0 0 6 17M13 13l-3 5h4l-3 5"/></svg>Storm debris</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Mail pileup</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M17 5l2 2M14.5 7.5l2 2"/></svg>Guest locked out</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>AC out</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/></svg>Slow leak</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-5"/></svg>High humidity</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 17A4.5 4.5 0 0 0 17 8a6 6 0 0 0-11.5 2A3.5 3.5 0 0 0 6 17M13 13l-3 5h4l-3 5"/></svg>Storm debris</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Mail pileup</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M17 5l2 2M14.5 7.5l2 2"/></svg>Guest locked out</li></ul><ul aria-hidden="true"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>AC out</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/></svg>Slow leak</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-5"/></svg>High humidity</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 17A4.5 4.5 0 0 0 17 8a6 6 0 0 0-11.5 2A3.5 3.5 0 0 0 6 17M13 13l-3 5h4l-3 5"/></svg>Storm debris</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Mail pileup</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M17 5l2 2M14.5 7.5l2 2"/></svg>Guest locked out</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>AC out</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/></svg>Slow leak</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-5"/></svg>High humidity</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 17A4.5 4.5 0 0 0 17 8a6 6 0 0 0-11.5 2A3.5 3.5 0 0 0 6 17M13 13l-3 5h4l-3 5"/></svg>Storm debris</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Mail pileup</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M17 5l2 2M14.5 7.5l2 2"/></svg>Guest locked out</li></ul></div></div><div class="mq rev"><div class="mq-track"><ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h6v7H6zM4 10h16a7 7 0 0 1-7 7h-1l1 4H8l1-4a7 7 0 0 1-5-7z"/></svg>Running toilet</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Tripped breaker</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M2 13c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M2 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/></svg>Green pool</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M6 10h12M9 6v1.5M9 13v2"/></svg>Fridge left open</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 7h16M4 11h16M4 15h16"/></svg>Storm shutters</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7" width="8" height="12" rx="4"/><path d="M12 7V4M8 11H4M20 11h-4M8 16H5M19 16h-3M9.5 4.5 8 3M14.5 4.5 16 3"/></svg>Ants</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h6v7H6zM4 10h16a7 7 0 0 1-7 7h-1l1 4H8l1-4a7 7 0 0 1-5-7z"/></svg>Running toilet</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Tripped breaker</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M2 13c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M2 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/></svg>Green pool</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M6 10h12M9 6v1.5M9 13v2"/></svg>Fridge left open</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 7h16M4 11h16M4 15h16"/></svg>Storm shutters</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7" width="8" height="12" rx="4"/><path d="M12 7V4M8 11H4M20 11h-4M8 16H5M19 16h-3M9.5 4.5 8 3M14.5 4.5 16 3"/></svg>Ants</li></ul><ul aria-hidden="true"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h6v7H6zM4 10h16a7 7 0 0 1-7 7h-1l1 4H8l1-4a7 7 0 0 1-5-7z"/></svg>Running toilet</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Tripped breaker</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M2 13c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M2 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/></svg>Green pool</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M6 10h12M9 6v1.5M9 13v2"/></svg>Fridge left open</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 7h16M4 11h16M4 15h16"/></svg>Storm shutters</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7" width="8" height="12" rx="4"/><path d="M12 7V4M8 11H4M20 11h-4M8 16H5M19 16h-3M9.5 4.5 8 3M14.5 4.5 16 3"/></svg>Ants</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h6v7H6zM4 10h16a7 7 0 0 1-7 7h-1l1 4H8l1-4a7 7 0 0 1-5-7z"/></svg>Running toilet</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Tripped breaker</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M2 13c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M2 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/></svg>Green pool</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M6 10h12M9 6v1.5M9 13v2"/></svg>Fridge left open</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 7h16M4 11h16M4 15h16"/></svg>Storm shutters</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7" width="8" height="12" rx="4"/><path d="M12 7V4M8 11H4M20 11h-4M8 16H5M19 16h-3M9.5 4.5 8 3M14.5 4.5 16 3"/></svg>Ants</li></ul></div></div></div>
+</section>
 <section class="ldg">
 <div class="ldg-in">
 <h2 class="hw-h">What it costs when nobody's checking</h2>
@@ -780,7 +1001,6 @@ renderSteps(); refreshHome(); jump(0);
 </ul>
 </div>
 </section>
-
 <section id="catch" class="cx">
 <h2 class="hw-h">Other things a weekly check catches</h2>
 <div class="cx-grid">
@@ -789,7 +1009,6 @@ renderSteps(); refreshHome(); jump(0);
 <figure class="cx-c"><div class="cx-img" style="background-image:url('img-catch-storm.jpg')"></div><figcaption><b>After a storm.</b> Tipped-over furniture and palm fronds on the screened patio, photographed and cleaned up the next day.</figcaption></figure>
 </div>
 </section>
-
 <section id="included" class="ow">
 <h2 class="hw-h">Built for two kinds of owners</h2>
 <div class="ow-grid">
@@ -797,49 +1016,42 @@ renderSteps(); refreshHome(); jump(0);
 <div class="ow-item ow-off"><div class="ow-img" style="background-image:url('img-bedroom.jpg')"></div><h3>Vacation rental hosts</h3><p>Owners who'd rather keep running their own listing. We back up your cleaner on turnovers, photograph the place before every guest, and keep the proof you need for a damage claim. You keep your bookings and your earnings, with no co-host cut.</p></div>
 </div>
 </section>
-
 <section id="pricing" class="price-sec">
-<div class="pricebox">
-<h2 class="hw-h">Founding members lock in their rate for 12 months</h2>
-<p>Pay only for the months you're away. Heading back down? Just text us "we're back May 3," and we'll pause your plan until you leave again.</p>
-<div class="pl-cards">
-<div class="pl-card"><p class="pl-name">Home</p><p class="pl-price">$119<span>/month</span></p><p class="pl-for">For snowbirds and second-home owners</p><p class="pl-what">A visit every two weeks, photo reports by text, and storm prep. Weekly visits are $199.</p></div>
-<div class="pl-card"><p class="pl-name">Host</p><p class="pl-price">$179<span>/month</span></p><p class="pl-for">For Airbnb hosts who run their own listing</p><p class="pl-what">Two inspections a month, trips when a guest reports a problem, and cleaner backup.</p></div>
+<div class="v-wrap">
+<div class="v-head rv"><div><p class="v-eyebrow">Pricing</p><h2 class="v-h2">Founding members lock in their rate for 12 months</h2></div><p class="v-sub">Pay only for the months you're away. Heading back down? Just text us "we're back May 3," and we'll pause your plan until you leave again.</p></div>
+<div class="v-plans">
+<div class="v-plan rv"><p class="nm">Home</p><p class="v-price"><span class="from">From</span> $69 <span>/ month</span></p><p class="for">For snowbirds and second-home owners</p><div class="v-vs"><div class="us"><span>Sparekey</span><b>$119</b><small>visits every two weeks</small></div><i>vs</i><div><span>Competitors</span><b>$150</b><small>typical price for the same visits</small></div></div><p class="v-tnote">Or once a month for $69, or every week for $199.</p>
+<ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg>Photo report by text after every visit</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12l-8.5 8.5a2.1 2.1 0 0 1-3-3L12 9"/><path d="M17.6 15 22 10.6M20 12.6l-6.4-6.4a3 3 0 0 0-4.2 0L8 7.6l1.5 1.5 1.5-1.5 6.5 6.5"/></svg>Repairs handled with trusted pros</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 17A4.5 4.5 0 0 0 17 8a6 6 0 0 0-11.5 2A3.5 3.5 0 0 0 6 17M13 13l-3 5h4l-3 5"/></svg>Storm prep and the check after</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>Pause when you're home</li></ul>
 </div>
-<ul class="pb-list">
-<li><b>Records your insurer asks for.</b> Every visit is dated and photographed, so you can show the home was checked.</li>
-<li><b>Visits you can count on.</b> Scheduled checks, not favors from a neighbor who's also out of town.</li>
-<li><b>One flat monthly price.</b> Never a percentage of your bookings.</li>
-</ul>
-<p class="pb-small">Only 20 founding spots. Extra visits, like arrival prep, are $45. Larger homes are quoted separately. No commitment, cancel anytime.</p>
-
+<div class="v-plan rv"><p class="nm">Host</p><p class="v-price">$179 <span>/ month</span></p><p class="for">For Airbnb hosts who run their own listing</p><div class="v-vs"><div class="us"><span>Sparekey</span><b>$179</b><small>flat, every month</small></div><i>vs</i><div><span>Competitors</span><b>$300–$900</b><small>co-hosts take 10–30% of $3,000 in bookings</small></div></div>
+<ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Two inspections a month</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>Trips when a guest reports a problem</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></svg>Backup cleaners from our local partners</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg>No cut of your bookings</li></ul></div>
+</div>
+<div class="v-why">
+<div class="rv"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg><b>Records your insurer asks for</b><span>Every visit is dated and photographed, so you can show the home was checked.</span></div>
+<div class="rv"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><b>Visits you can count on</b><span>Scheduled checks, not favors from a neighbor who's also out of town.</span></div>
+<div class="rv"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg><b>One flat monthly price</b><span>Never a percentage of your bookings.</span></div>
+</div>
+<p class="v-fine">Extra visits are $45, and larger homes are quoted separately. Competitor prices: median of six published Florida home watch rates (Dec 2026) and co-host fees per <a href="https://learn.10xbnb.com/airbnb-co-host-fees/" target="_blank" rel="noopener">10xBNB</a>.</p>
 </div>
 </section>
-
 <section class="founder">
-
-<div class="f-text">
+<div class="f-text rv">
+<p class="v-eyebrow">Why Sparekey</p>
 <p class="f-quote">Growing up, I watched my mom run vacation rentals and always wished I could help her take care of them. Now I can.</p>
 <p class="f-name"><b>Ella</b><span>Founder, Sparekey</span></p>
 </div>
 </section>
-
-<section id="join" style="background: #161616; color: #FFFFFF">
-<div style="max-width: 1160px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px">
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<h2 style="margin: 0; font-family: 'Hanken Grotesk', sans-serif; font-size: clamp(32px, 3.4vw, 42px); font-weight: 700; letter-spacing: -1px; line-height: 1.1">Join the waitlist</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #BDBDBD">Founding members lock in their rate. We'll reach out personally as we open spots in your area.</p>
-</div>
-<form class="sk-form jn-form" name="waitlist" method="POST" style="flex: 1 1 440px; min-width: 0; align-self: center">
+<section id="join" class="v-join"><div class="v-join-in">
+<div><p class="v-eyebrow">Founding members</p>
+<h2>Join the waitlist.</h2>
+<p class="v-sub">Founding members lock in their rate. We'll reach out personally as we open spots in your area.</p></div>
+<form class="sk-form jn-form" name="waitlist" method="POST">
 <input type="hidden" name="form-name" value="waitlist"><input type="hidden" name="source" class="src-in">
 <div class="jn-row"><input type="email" name="email" required placeholder="Your email" aria-label="Your email"><button class="sk-btn" type="submit">Join the waitlist</button></div>
-<div class="hj-ok" style="color:#7FD3A4">You're on the list. We'll be in touch soon.</div>
+<div class="hj-ok" style="color:#9FE0BC">You're on the list. We'll be in touch soon.</div>
 <div class="hj-err" style="color:#FFB4A6">That didn't go through. Please try again.</div>
 </form>
-</div>
-</section>
-
-
+</div></section>
 <div class="jm" id="joinModal" hidden>
 <div class="jm-card" role="dialog" aria-modal="true" aria-labelledby="jmTitle">
 <button type="button" class="jm-x" aria-label="Close">&times;</button>
@@ -871,14 +1083,12 @@ renderSteps(); refreshHome(); jump(0);
 </div>
 </div>
 </div>
-<footer style="background: #161616; color: #9A9A9A; border-top: 1px solid #2A2A2A">
-<div style="max-width: 1160px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px">
-<span style="display: flex; align-items: center; gap: 10px; color: #FFFFFF"><span style="font-family: 'Hanken Grotesk', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.4px">sparekey</span><span style="color: #8A8A8A">Care when you're not there.</span></span>
-<span style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap"><a href="mailto:hello@sparekeyhome.com" style="color: #FFFFFF; text-decoration: none">hello@sparekeyhome.com</a><span>© 2026 Sparekey</span></span>
+<footer class="v-foot"><div class="v-foot-in">
+<a class="v-logo" href="#top" style="gap:7px"><svg width="20" height="20" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true"><g transform="rotate(-45 24 24)"><path fill-rule="evenodd" d="M12 14a10 10 0 1 1 0 20a10 10 0 1 1 0-20zM12 20a4 4 0 1 0 0 8a4 4 0 1 0 0-8z"></path><rect x="21" y="21" width="25" height="6"></rect><rect x="37" y="27" width="4" height="6"></rect><rect x="42.5" y="27" width="3.5" height="4"></rect></g></svg><span style="font-size:17px">sparekey</span></a>
+<span>Care when you're not there.</span>
+<span style="display:flex;gap:20px;flex-wrap:wrap"><a href="mailto:hello@sparekeyhome.com">hello@sparekeyhome.com</a><span>© 2026 Sparekey</span></span>
+</div></footer>
 </div>
-</footer>
-</div>
-
 <script>
 (function(){
   // where did this visitor come from? (?src=, utm_*, or Facebook referrer)
@@ -991,6 +1201,10 @@ renderSteps(); refreshHome(); jump(0);
   var cio=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('lit'); cio.unobserve(e.target);} });},{threshold:.25});
   document.querySelectorAll('.cx figure').forEach(function(f,i){ f.querySelector('.cx-img').style.transitionDelay=(i*120)+'ms'; cio.observe(f); });
 })();
+</script>
+<script>
+
+(function(){var n=document.getElementById('vNav');function f(){n.classList.toggle('bar',scrollY>Math.min(innerHeight*.5,420));}addEventListener('scroll',f,{passive:true});f();})();
 </script>
 </body>
 </html>
